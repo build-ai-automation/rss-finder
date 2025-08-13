@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RSS Feed Finder</title>
+  <meta name="description" content="Find any website's RSS feed quickly."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <h1>RSS Feed Finder</h1>
+      <p>Paste a website URL. We’ll detect its RSS feed for you.</p>
+    </header>
+
+    <main class="card">
+      <div class="input-row">
+        <input id="siteUrl" type="url" placeholder="e.g. https://example.com" />
+        <button id="findBtn" aria-label="Find RSS feed">Find</button>
+      </div>
+
+      <div id="tip">Tip: Works great with WordPress, Medium, Tumblr, Blogger, etc.</div>
+
+      <div id="status" class="status hidden">
+        <div class="spinner" aria-hidden="true"></div>
+        <span id="statusText">Searching…</span>
+      </div>
+
+      <div id="result" class="result"></div>
+    </main>
+
+    <footer class="foot">
+      <span>Made for you — zero coding needed.</span>
+    </footer>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
